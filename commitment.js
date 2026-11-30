@@ -41,7 +41,7 @@ form.addEventListener('submit',async event=>{
   form.hidden=true;const success=document.querySelector('#success');success.hidden=false;success.focus();success.scrollIntoView({behavior:'smooth',block:'start'});
  }catch{
   error.textContent='We could not confirm your submission. Your entries are still here. Please check your connection and try again. If you already submitted, contact the Fearless team before sending again.';error.hidden=false;
- }finally{submit.disabled=false;submit.textContent='Sign & submit commitment'}
+ }finally{submit.disabled=false;submit.textContent='Sign & share with us'}
 });
 validate();
 
