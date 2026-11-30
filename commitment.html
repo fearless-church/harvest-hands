@@ -8,10 +8,14 @@
 <title>Family Commitment | Harvest Hands</title>
 <link rel="stylesheet" href="/commitment.css">
 <script src="/commitment.js" defer></script>
+<script src="/commitment-hero.js" defer></script>
 </head>
 <body>
+<header class="commitment-hero">
+<video id="hero-video" muted loop playsinline preload="metadata" poster="/hero-flyover-poster.jpg" aria-hidden="true"><source src="/hero-flyover.mp4" type="video/mp4"></video>
+<div class="hero-scrim" aria-hidden="true"></div>
+<div class="hero-content"><img class="brand" src="/harvest-hands-logo.png" alt="Harvest Hands"><p class="eyebrow">A HOUSE FOR THE HARVEST</p><h1>A commitment.<br>A lasting impact.</h1><p class="intro">Thank you for helping make a home for Fearless. Record your family’s loan commitment, donation, or both below.</p></div><button type="button" id="video-toggle" class="video-toggle" hidden>Pause background video</button></header>
 <main>
-<header><img class="brand" src="/harvest-hands-logo.png" alt="Harvest Hands"><p class="eyebrow">A HOUSE FOR THE HARVEST</p><h1>A commitment.<br>A lasting impact.</h1><p class="intro">Thank you for helping make a home for Fearless. Record your family’s loan commitment, donation, or both below.</p></header>
 <form name="family-commitment" method="POST" data-netlify="true" netlify-honeypot="website" id="commitment">
 <input type="hidden" name="form-name" value="family-commitment">
 <p hidden><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></p>
