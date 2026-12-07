@@ -2,7 +2,8 @@ name: Update Harvest Hands Giving Total
 
 on:
   schedule:
-    - cron: '0,30 * * * *'
+    # Avoid peak scheduler load at the top of the hour.
+    - cron: '17,47 * * * *'
   workflow_dispatch:
 
 permissions:
